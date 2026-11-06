@@ -110,9 +110,11 @@ Some records expire on their own:
 - A raid's record is kept until the raid is settled and then for 24 hours.
 - Save receipts expire after 24 hours, and the list of recently saved actions
   after 30 days.
-- A logged-out kingdom that was never played is deleted after one day; one that
-  was played is deleted 30 days after its last save. The copies kept when you
-  sign in are deleted after 90 days.
+- A logged-out kingdom that was opened but never played is deleted after one
+  day. A kingdom that was played is not deleted for being left alone, whether
+  you were signed in or not, and neither are the copies kept when you sign in.
+  A logged-out kingdom can only be reached from the browser it was played in,
+  so sign in to keep it if you clear your browser data or change devices.
 - Kingdoms that have not been played for 30 days stop being offered as raid
   targets.
 - The administrator audit record keeps the latest 1,000 actions.

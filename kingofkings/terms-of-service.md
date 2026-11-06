@@ -34,8 +34,9 @@ paid for the highest division reached and high trophy counts are reduced.
 Your kingdom and purchases are associated with your Reddit account in the
 community's app installation. Use the same account and community to reach your
 saved progress; do not assume progress or purchases transfer between accounts or
-communities. If you play without signing in, your kingdom is kept for a limited
-time (see the [Privacy Policy](privacy-policy.md)); sign in to keep it.
+communities. If you play without signing in, your kingdom can only be reached
+from the browser you played it in: clearing your browser data or changing devices
+can lose it. Sign in to keep it safe (see the [Privacy Policy](privacy-policy.md)).
 
 Keep your account secure. Connectivity problems, clearing browser data, platform
 changes, and removal of an installation can affect access to progress. Contact
