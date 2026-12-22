@@ -15,3 +15,4 @@ Documents (Privacy Policy, Terms of Service) for HackerHouse apps.
 | Outbreak Raiders | [View](outbreakraiders/privacy-policy.md) | [View](outbreakraiders/terms-of-service.md) |
 | King of Kings | [View](kingofkings/privacy-policy.md) | [View](kingofkings/terms-of-service.md) |
 | Pocket Rooms | [View](pocketrooms/privacy-policy.md) | [View](pocketrooms/terms-of-service.md) |
+| Open Until the End | [View](openuntiltheend/privacy-policy.md) | [View](openuntiltheend/terms-of-service.md) |
