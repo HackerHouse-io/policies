@@ -1,6 +1,6 @@
 # Open Until the End, Privacy Policy
 
-**Last updated: December 22, 2026**
+**Last updated: December 23, 2026**
 
 Open Until the End: Zombie Idle Tycoon (the "App") is a game made by **HackerHouse**
 ("we"). It runs on Reddit's Developer Platform (Devvit). Your game is kept in Reddit's
@@ -21,6 +21,9 @@ community that has the App.
 - **A link to your Reddit avatar**, for up to 12 hours, to show it in Rankings.
 - **Whether you moderate the community**, for up to an hour, so moderator tools show only
   to moderators.
+- **Your daily mini-game answers and votes**, and the prizes that wait for you.
+- **A comment a moderator picked** for a later mini-game: its words, your username and
+  account ID, and when it was picked. Only when a moderator chooses that comment.
 - **Winner flairs** the App gave you, so it can take them off when the week is over.
 - **Notes of changes a moderator made to your game**, such as an item given to put a
   purchase right: what changed, when, and which moderator did it.
@@ -39,7 +42,8 @@ in your own browser. Clearing the browser's storage removes them.
 
 - No real name, email address, phone number, location or contacts.
 - No card or bank details.
-- No reading of your messages, or of your posts and comments.
+- No reading of your messages or posts. The App reads a comment only when a moderator picks
+  it for a mini-game, and then checks whether it was deleted or changed.
 
 If you message the moderators, they receive what you write, under Reddit's own rules.
 
@@ -56,9 +60,12 @@ cheating, answer requests for help, fix errors, and see which parts of the game 
 - **Posts and flairs.** The top 3 in the weekly Showdown may be named in a post in the
   community, with their avatars and points, and may wear a flair for a week. Buying the
   Regular's Badge gives you a flair and a badge by your name.
+- **The daily mini-game** shows everyone how all players answered, as totals without names.
+  If a moderator picks your comment, its words appear in a later mini-game with your
+  username.
 - **Moderators of the community** can see totals for all players. Moderators with every
-  permission can also look up a player's game, purchases and the changes made to it, so
-  they can help.
+  permission can also look up a player's game, purchases and the changes made to it, and
+  whether someone has played the daily mini-game, so they can help.
 - **Reddit** stores the data and runs the payments, under the
   [Reddit Privacy Policy](https://www.reddit.com/policies/privacy-policy).
 
@@ -73,6 +80,9 @@ Join.
 - Your save and purchase records: for as long as the App is installed in the community, so
   you can come back to them, unless you ask us to delete them.
 - Showdown boards: about 8 weeks. Pop-up Stand boards: about 2 weeks after the stand closes.
+- Daily mini-game answers and votes: until 60 days after the last one you play.
+- A picked comment: until you delete or edit it, a moderator removes it, or your data is
+  deleted.
 - Avatar links: up to 12 hours.
 - Posts the App made stay on Reddit until they are removed.
 
