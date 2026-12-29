@@ -16,3 +16,4 @@ Documents (Privacy Policy, Terms of Service) for HackerHouse apps.
 | King of Kings | [View](kingofkings/privacy-policy.md) | [View](kingofkings/terms-of-service.md) |
 | Pocket Rooms | [View](pocketrooms/privacy-policy.md) | [View](pocketrooms/terms-of-service.md) |
 | Open Until the End | [View](openuntiltheend/privacy-policy.md) | [View](openuntiltheend/terms-of-service.md) |
+| Rocketopia | [View](rocketopia/privacy-policy.md) | [View](rocketopia/terms-of-service.md) |
