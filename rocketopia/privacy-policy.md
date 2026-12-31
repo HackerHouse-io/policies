@@ -1,14 +1,16 @@
 # Rocketopia — Privacy Policy
 
-**Last updated December 29, 2026**
+**Last updated December 30, 2026**
 
 **HackerHouse** (“we”) makes Rocketopia, a match-3 game on Reddit’s Developer
 Platform (Devvit). This policy covers the Reddit game. Reddit handles your
-account and hosts the game under the [Reddit Privacy Policy](https://www.reddit.com/policies/privacy-policy).
+account and payments and hosts the game under the [Reddit Privacy Policy](https://www.reddit.com/policies/privacy-policy).
 
 **The short version.** Signed-in players save their city on Reddit. Guest
 progress stays on the device. If you play while signed in, your Reddit username
-and results can appear in rankings even if you never tap Share.
+and results can appear in rankings even if you never tap Share. If you buy
+something with Reddit Gold, we keep a record of the order, but never see your
+payment details.
 
 ## What the game uses and why
 
@@ -18,8 +20,15 @@ and results can appear in rankings even if you never tap Share.
   open the right mode and show rankings. Your account ID identifies your
   Reddit account.
 - **Your city and inventory.** We save your level, construction progress,
-  energy, coins, hearts and refill time, boosters, win streaks and sound
-  settings so you can keep playing where you left off.
+  energy, coins, hearts and refill time, boosters, timed power-ups, win
+  streaks, weekly race results, chosen captain, Captain’s Pass and Comet Trail
+  progress, and sound settings so you can keep playing where you left off.
+- **Purchases.** If you buy something with Reddit Gold, we keep the Reddit
+  order ID, your account ID, the item, the time and whether it was refunded.
+  Your save also lists recent order IDs and how often and when you last bought
+  each item. We use these to deliver purchases once, apply purchase limits,
+  handle refunds and help with problems. Reddit and its payment providers
+  handle the payment. We do not receive your card or bank details.
 - **Puzzles and results.** For a run we use the board’s starting information,
   including a number that recreates the board, the level, starting power-ups
   and start time. Daily Launch also keeps the puzzle day, attempt status,
@@ -28,25 +37,39 @@ and results can appear in rankings even if you never tap Share.
   attempt.
 - **Moves.** When you submit a signed-in result, the game sends a compact
   record of your moves to its server on Reddit. The server replays the moves
-  to check the result and use of items. The game does not keep a permanent
+  to check the result and use of items. If you start the Daily Launch on the
+  card in your feed, those first moves are kept on the server for up to two
+  days so the game can continue from them. The game does not keep a permanent
   server-side history of your moves.
+- **Daily Launch card.** To learn which card design works better, we count how
+  many people see a card, tap it, open the game, play and finish. For up to
+  the first 5,000 people who see a card in a community, we record the ID
+  Reddit gives us for that visitor, signed in or not, which of these steps
+  they reached and when. We do not use this for advertising.
 - **Errors and support.** If something fails, the game may write the failed
   action and error details to Reddit’s app logs. If you contact us, we receive
   your message, contact information and any files you choose to send. We use
   these to investigate problems and respond to you.
 
 You do not need to provide a real name, email address, phone number, precise
-location or payment details to play. The game does not read your private
+location or payment details to us to play. The game does not read your private
 messages or browse your activity elsewhere on Reddit. We do not run an
 external gameplay server or use third-party advertising or analytics tools.
 
 ## What others can see
 
 **Rankings are automatic.** When you advance in the campaign or finish a
-Daily Launch while signed in, we use your Reddit username and level or score
-for the relevant leaderboard. Players can see the top entries and their own
-standing. The daily game card can also show how many people played and the
-leading result. Your inventory and full save are not displayed on these boards.
+Daily Launch while signed in, we use your Reddit username, chosen captain and
+results for the daily, weekly and all-time rankings. Players can see the top
+entries, their own standing and the players near them. The weekly race places
+you in a group of up to ten players who see each other’s names and wins.
+
+Anyone viewing a ranking can open a player’s card. It shows your level, puzzles
+solved, longest win streak, most wins in a week and how far your city is built.
+If you have the Captain’s Pass, your name and frame are golden, so others can
+tell that you have it. Your inventory, other purchases and full save are not
+displayed. The daily game card can also show how many people played and the
+leading result.
 
 **Sharing is optional.** Tapping Share opens Reddit’s sharing options with
 your result. You decide whether and where to send it. Rocketopia creates
@@ -54,7 +77,7 @@ community game and puzzle posts under the app’s identity. It does not
 automatically publish posts or comments as you.
 
 Reddit provides the hosting and storage. Authorized members of the development
-team can use game records to support players, maintain the game and investigate
+team can use game and purchase records to support players, maintain the game and investigate
 abuse. If you contact moderators, they can see what you send them. We do not
 sell your information or share it for advertising. We may disclose information
 where required by law.
@@ -66,8 +89,14 @@ where required by law.
   automatic expiration. We keep them to provide continuing progress and
   rankings, and delete them when no longer needed or when required by a
   valid request, Reddit’s rules or applicable law.
-- **Daily leaderboards** expire ten days after the last score is recorded
-  on that day’s board. Separately, your save keeps your latest Daily Launch
+- **Purchase records** expire about 400 days after the purchase or refund.
+  Recent order IDs and purchase counts in your save stay with the save.
+- **Weekly race groups** expire about 60 days after the last player joins them.
+  Your best week stays in your save.
+- **Daily Launch card records** expire within about 180 days after the last
+  person is added to them.
+- **Daily leaderboards** expire ten days after the last player joins
+  that day’s board. Separately, your save keeps your latest Daily Launch
   attempt until a new daily attempt replaces it. The total number of daily
   puzzles completed remains part of your save.
 - **On your device**, the game can store guest progress, sound preferences,
@@ -88,8 +117,9 @@ in the subject. Include your Reddit username and the community or game-post
 link. We may ask you to verify control of the account. Never send a password
 or payment information.
 
-Deleting your save can permanently remove your city, progress and earned
-items. To remove local data, clear the game’s site storage on the device
+Deleting your save can permanently remove your city, progress and items,
+including items you bought. We may need to keep some purchase records where the
+law requires it. To remove local data, clear the game’s site storage on the device
 where you played. For Reddit account or platform records, use
 [Reddit’s privacy resources](https://www.reddit.com/policies/privacy-policy).
 
