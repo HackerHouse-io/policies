@@ -1,6 +1,6 @@
 # Rocketopia — Privacy Policy
 
-**Last updated December 30, 2026**
+**Last updated December 31, 2026**
 
 **HackerHouse** (“we”) makes Rocketopia, a match-3 game on Reddit’s Developer
 Platform (Devvit). This policy covers the Reddit game. Reddit handles your
@@ -8,9 +8,9 @@ account and payments and hosts the game under the [Reddit Privacy Policy](https:
 
 **The short version.** Signed-in players save their city on Reddit. Guest
 progress stays on the device. If you play while signed in, your Reddit username
-and results can appear in rankings even if you never tap Share. If you buy
-something with Reddit Gold, we keep a record of the order, but never see your
-payment details.
+and results can appear in rankings even if you never tap Share, and your player
+profile is public. If you buy something with Reddit Gold, we keep a record of
+the order, but never see your payment details.
 
 ## What the game uses and why
 
@@ -64,12 +64,15 @@ results for the daily, weekly and all-time rankings. Players can see the top
 entries, their own standing and the players near them. The weekly race places
 you in a group of up to ten players who see each other’s names and wins.
 
-Anyone viewing a ranking can open a player’s card. It shows your level, puzzles
-solved, longest win streak, most wins in a week and how far your city is built.
-If you have the Captain’s Pass, your name and frame are golden, so others can
-tell that you have it. Your inventory, other purchases and full save are not
-displayed. The daily game card can also show how many people played and the
-leading result.
+**Profiles are public.** Anyone viewing a ranking can open a player’s profile
+card. It shows your Reddit username, the avatar, frame, name style and badges you
+wear or have earned, your level and district, and your results: levels won,
+first-try wins, longest win streak, days in a row, most wins in a week, race
+trophies, Daily Launch wins and districts built. Some avatars come with a
+purchase, and the Captain’s Pass brings a golden name and frame, so what you wear
+can show others that you bought something. Your coins, items, order records and
+full save are not displayed. The daily game card can also show how many people
+played and the leading result.
 
 **Sharing is optional.** Tapping Share opens Reddit’s sharing options with
 your result. You decide whether and where to send it. Rocketopia creates
