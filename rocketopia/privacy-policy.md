@@ -1,6 +1,6 @@
 # Rocketopia — Privacy Policy
 
-**Last updated December 31, 2026**
+**Last updated January 1, 2027**
 
 **HackerHouse** (“we”) makes Rocketopia, a match-3 game on Reddit’s Developer
 Platform (Devvit). This policy covers the Reddit game. Reddit handles your
@@ -90,8 +90,16 @@ where required by law.
 - **Signed-in progress** is stored in Reddit’s managed storage for the
   community where you play. Saves and all-time ranking entries have no fixed
   automatic expiration. We keep them to provide continuing progress and
-  rankings, and delete them when no longer needed or when required by a
+  rankings, and delete them when you delete your data in the game, when your
+  Reddit account is deleted, when no longer needed or when required by a
   valid request, Reddit’s rules or applicable law.
+- **Deleted Reddit accounts.** For each signed-in player we keep the account
+  ID with the date of our next check whether the account still exists. We
+  check about a week after you last played, then about once a week. If the
+  account cannot be found, we remove it from the rankings at that check. If it
+  still cannot be found about two weeks later, we delete the records we keep
+  about it, including purchase records. We wait because a suspended account
+  looks the same to us as a deleted one.
 - **Purchase records** expire about 400 days after the purchase or refund.
   Recent order IDs and purchase counts in your save stay with the save.
 - **Weekly race groups** expire about 60 days after the last player joins them.
@@ -113,17 +121,23 @@ where required by law.
 
 ## Your choices and requests
 
-To request access, a copy, correction or deletion of your game data,
+**To delete your game data**, open Settings in the game and choose “Delete my
+data”. This deletes your save, your ranking entries, your order records and
+your Daily Launch card records in the community where you are playing, and
+what the game stores on that device. It works right away and cannot be
+undone. If you play in several communities, do this in each one.
+
+To request access, a copy or a correction, or if you cannot use that button,
 [message the Rocketopia moderators](https://www.reddit.com/message/compose?to=%2Fr%2FRocketopia)
 or email [HackerHouse](mailto:clovera19@gmail.com) with “Rocketopia privacy”
 in the subject. Include your Reddit username and the community or game-post
 link. We may ask you to verify control of the account. Never send a password
 or payment information.
 
-Deleting your save can permanently remove your city, progress and items,
-including items you bought. We may need to keep some purchase records where the
-law requires it. To remove local data, clear the game’s site storage on the device
-where you played. For Reddit account or platform records, use
+Deleting your data permanently removes your city, progress and items,
+including items you bought. Reddit keeps its own records of your payments. You
+can also remove only the local data: clear the game’s site storage on the
+device where you played. For Reddit account or platform records, use
 [Reddit’s privacy resources](https://www.reddit.com/policies/privacy-policy).
 
 Depending on where you live, you may also have rights to object to processing,
